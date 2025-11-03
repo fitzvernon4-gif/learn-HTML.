@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate HTML Course</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+  }
+  header {
+    background: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+  }
+  nav {
+    background: #003f7f;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  nav a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+  }
+  nav a:hover {
+    background: #004f9e;
+  }
+  section {
+    padding: 20px 40px;
+    max-width: 950px;
+    margin: auto;
+  }
+  h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+  }
+  pre {
+    background: #272822;
+    color: #f8f8f2;
+    padding: 10px;
+    overflow-x: auto;
+    border-radius: 5px;
+  }
+  iframe {
+    width: 100%;
+    height: 160px;
+    border: 1px solid #aaa;
+    background: white;
+  }
+  .try {
+    background: #0056b3;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 6px;
+  }
+  .quiz, .end, #live-test {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    margin-top: 20px;
+  }
+  footer {
+    background: #003f7f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+  ul {
+    line-height: 1.7;
+  }
+  textarea {
+    font-family: monospace;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ultimate HTML Course 🌐</h1>
+  <p>Learn HTML step-by-step with live examples</p>
+</header>
+
+<nav>
+  <a href="#intro">Intro</a>
+  <a href="#structure">Structure</a>
+  <a href="#tags">Tags</a>
+  <a href="#links">Links</a>
+  <a href="#lists">Lists</a>
+  <a href="#images">Images</a>
+  <a href="#forms">Forms</a>
+  <a href="#tables">Tables</a>
+  <a href="#media">Media</a>
+  <a href="#semantic">Semantic</a>
+  <a href="#seo">SEO</a>
+  <a href="#quiz">Quiz</a>
+  <a href="#live-test">Live Test</a>
+</nav>
+
+<section id="intro">
+  <h2>1. Introduction</h2>
+  <p>HTML (HyperText Markup Language) gives structure to web pages. It defines elements like headings, text, links, images, and interactive forms.</p>
+</section>
+
+<section id="structure">
+  <h2>2. HTML Document Structure</h2>
+  <pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;My Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Welcome to HTML&lt;/h1&gt;
+    &lt;p&gt;This is a sample web page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+  <button class="try" onclick="tryCode(0)">Try it</button>
+  <iframe id="result0"></iframe>
+</section>
+
+<section id="tags">
+  <h2>3. Basic Tags</h2>
+  <ul>
+    <li><b>&lt;h1&gt; - &lt;h6&gt;</b>: Headings</li>
+    <li><b>&lt;p&gt;</b>: Paragraph</li>
+    <li><b>&lt;br&gt;</b>: Line break</li>
+    <li><b>&lt;b&gt;</b> and <b>&lt;i&gt;</b>: Bold and italic text</li>
+  </ul>
+  <pre>&lt;h1&gt;This is a Heading&lt;/h1&gt;
+&lt;p&gt;This is a &lt;b&gt;bold&lt;/b&gt; word and this is &lt;i&gt;italic&lt;/i&gt;.&lt;/p&gt;
+</pre>
+  <button class="try" onclick="tryCode(1)">Try it</button>
+  <iframe id="result1"></iframe>
+</section>
+
+<section id="links">
+  <h2>4. Links</h2>
+  <pre>&lt;a href="https://www.openai.com" target="_blank"&gt;Visit OpenAI&lt;/a&gt;</pre>
+  <button class="try" onclick="tryCode(2)">Try it</button>
+  <iframe id="result2"></iframe>
+</section>
+
+<section id="lists">
+  <h2>5. Lists</h2>
+  <pre>&lt;ul&gt;
+  &lt;li&gt;Apples&lt;/li&gt;
+  &lt;li&gt;Bananas&lt;/li&gt;
+  &lt;li&gt;Oranges&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;First&lt;/li&gt;
+  &lt;li&gt;Second&lt;/li&gt;
+  &lt;li&gt;Third&lt;/li&gt;
+&lt;/ol&gt;</pre>
+  <button class="try" onclick="tryCode(3)">Try it</button>
+  <iframe id="result3"></iframe>
+</section>
+
+<section id="images">
+  <h2>6. Images</h2>
+  <pre>&lt;img src="https://placekitten.com/250/200" alt="A cute kitten"&gt;</pre>
+  <button class="try" onclick="tryCode(4)">Try it</button>
+  <iframe id="result4"></iframe>
+</section>
+
+<section id="forms">
+  <h2>7. Forms</h2>
+  <pre>&lt;form&gt;
+  Name: &lt;input type="text" name="name"&gt;&lt;br&gt;
+  Password: &lt;input type="password" name="pwd"&gt;&lt;br&gt;
+  Gender:
+  &lt;input type="radio" name="gender" value="m"&gt;Male
+  &lt;input type="radio" name="gender" value="f"&gt;Female&lt;br&gt;
+  &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</pre>
+  <button class="try" onclick="tryCode(5)">Try it</button>
+  <iframe id="result5"></iframe>
+</section>
+
+<section id="tables">
+  <h2>8. Tables</h2>
+  <pre>&lt;table border="1" cellpadding="5"&gt;
+  &lt;tr&gt;&lt;th&gt;Name&lt;/th&gt;&lt;th&gt;Score&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Alice&lt;/td&gt;&lt;td&gt;95&lt;/td&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;Bob&lt;/td&gt;&lt;td&gt;89&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre>
+  <button class="try" onclick="tryCode(6)">Try it</button>
+  <iframe id="result6"></iframe>
+</section>
+
+<section id="media">
+  <h2>9. Multimedia</h2>
+  <pre>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+
+&lt;video width="250" controls&gt;
+  &lt;source src="movie.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</pre>
+</section>
+
+<section id="semantic">
+  <h2>10. Semantic HTML</h2>
+  <p>Semantic elements clearly describe their purpose:</p>
+  <ul>
+    <li>&lt;header&gt; — Intro or navigation section</li>
+    <li>&lt;nav&gt; — Menu or links</li>
+    <li>&lt;article&gt; — Independent content</li>
+    <li>&lt;footer&gt; — Footer info</li>
+  </ul>
+  <pre>&lt;header&gt;Welcome!&lt;/header&gt;
+&lt;article&gt;
+  &lt;h2&gt;About Me&lt;/h2&gt;
+  &lt;p&gt;I’m learning web development.&lt;/p&gt;
+&lt;/article&gt;
+&lt;footer&gt;Contact: me@example.com&lt;/footer&gt;
+</pre>
+  <button class="try" onclick="tryCode(7)">Try it</button>
+  <iframe id="result7"></iframe>
+</section>
+
+<section id="seo">
+  <h2>11. HTML & SEO</h2>
+  <p>SEO (Search Engine Optimization) helps web pages appear in search results. Good HTML structure improves visibility.</p>
+  <ul>
+    <li>Use clear titles (&lt;title&gt;)</li>
+    <li>Add descriptions (&lt;meta name="description"&gt;)</li>
+    <li>Use headings logically (H1 → H2 → H3)</li>
+    <li>Include alt text in images</li>
+  </ul>
+</section>
+
+<section id="quiz" class="quiz">
+  <h2>12. Final Quiz</h2>
+  <p>Which tag creates a hyperlink?</p>
+  <input type="radio" name="q1" value="a">&lt;link&gt;<br>
+  <input type="radio" name="q1" value="b">&lt;a&gt;<br>
+  <input type="radio" name="q1" value="c">&lt;href&gt;<br><br>
+  <button class="try" onclick="checkQuiz()">Check Answer</button>
+  <p id="quizResult"></p>
+</section>
+
+<section id="live-test">
+  <h2>💻 Test Your HTML Code</h2>
+  <p>Write your HTML below and click "Run" to see the output instantly.</p>
+  <textarea id="userCode" style="width:100%; height:150px; font-family:monospace; padding:10px;" placeholder="Type your HTML here...">
+<h1>Hello World!</h1>
+<p>This is a live test.</p>
+  </textarea><br>
+  <button class="try" onclick="runUserCode()">Run</button>
+  <iframe id="userResult" style="width:100%; height:200px; border:1px solid #aaa; margin-top:10px;"></iframe>
+</section>
+
+<section class="end">
+  <h2>🎉 Congratulations!</h2>
+  <p>Once your buddy finishes this, they’ll understand how to structure and build web pages using HTML.</p>
+  <p>Next step: learn <b>CSS</b> for styling and <b>JavaScript</b> for interactivity.</p>
+</section>
+
+<footer>
+  Made by fitz | © 2025
+</footer>
+
+<script>
+const examples = [
+`<!DOCTYPE html><html><body><h1>Welcome!</h1><p>This is HTML.</p></body></html>`,
+`<h1>This is a Heading</h1><p>This is <b>bold</b> and <i>italic</i>.</p>`,
+`<a href='https://www.openai.com' target='_blank'>Visit OpenAI</a>`,
+`<ul><li>Apples</li><li>Bananas</li><li>Oranges</li></ul><ol><li>First</li><li>Second</li><li>Third</li></ol>`,
+`<img src='https://placekitten.com/250/200' alt='A cute kitten'>`,
+`<form>Name: <input type='text'><br>Password: <input type='password'><br><button>Submit</button></form>`,
+`<table border='1'><tr><th>Name</th><th>Score</th></tr><tr><td>Alice</td><td>95</td></tr><tr><td>Bob</td><td>89</td></tr></table>`,
+`<header>Header</header><article><h2>Article Title</h2><p>Some text...</p></article><footer>Footer</footer>`
+];
+
+function tryCode(index) {
+  const frame = document.getElementById("result" + index);
+  const doc = frame.contentDocument || frame.contentWindow.document;
+  doc.open();
+  doc.write(examples[index]);
+  doc.close();
+}
+
+function checkQuiz() {
+  const ans = document.querySelector('input[name="q1"]:checked');
+  const result = document.getElementById('quizResult');
+  if (!ans) {
+    result.textContent = "Please select an answer.";
+    result.style.color = "orange";
+    return;
+  }
+  if (ans.value === "b") {
+    result.textContent = "✅ Correct! The <a> tag creates links.";
+    result.style.color = "green";
+  } else {
+    result.textContent = "❌ Incorrect. The correct answer is <a>.";
+    result.style.color = "red";
+  }
+}
+
+function runUserCode() {
+  const code = document.getElementById('userCode').value;
+  const frame = document.getElementById('userResult');
+  const doc = frame.contentDocument || frame.contentWindow.document;
+  doc.open();
+  doc.write(code);
+  doc.close();
+}
+</script>
+</body>
+</html>
